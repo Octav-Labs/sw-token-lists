@@ -58,5 +58,13 @@
     "symbol": "stkABPT",
     "decimals": 18,
     "logoURI": "https://raw.githubusercontent.com/sonarwatch/token-lists/main/images/ethereum/0xa1116930326D21fB917d5A27F1E9943A9595fb47.png"
+  },
+  {
+    "chainId": 1,
+    "address": "0x35282d87011f87508D457F08252Bc5bFa52E10A0",
+    "name": "Prisma ULTRA USD",
+    "symbol": "ULTRA",
+    "decimals": 18,
+    "logoURI": "https://raw.githubusercontent.com/Octav-Labs/sw-token-lists/main/images/ethereum/0x35282d87011f87508D457F08252Bc5bFa52E10A0.png"
   }
 ]
