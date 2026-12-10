@@ -22,5 +22,12 @@
     "extensions": {
       "coingeckoId": "wbnb"
     }
+  },
+  {
+    "chainId": 56,
+    "address": "0xd8002d4bd1d50136A731c141e3206D516E6D3b3d",
+    "name": "GOMBLE",
+    "symbol": "GM",
+    "decimals": 18
   }
 ]

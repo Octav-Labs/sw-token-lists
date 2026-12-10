@@ -58,5 +58,16 @@
     "symbol": "stkABPT",
     "decimals": 18,
     "logoURI": "https://raw.githubusercontent.com/sonarwatch/token-lists/main/images/ethereum/0xa1116930326D21fB917d5A27F1E9943A9595fb47.png"
+  },
+  {
+    "chainId": 1,
+    "address": "0x95CeF13441Be50d20cA4558CC0a27B601aC544E5",
+    "name": "Manta",
+    "symbol": "MANTA",
+    "decimals": 18,
+    "logoURI": "https://raw.githubusercontent.com/Octav-Labs/sw-token-lists/main/images/ethereum/0x95CeF13441Be50d20cA4558CC0a27B601aC544E5.png",
+    "extensions": {
+      "coingeckoId": "manta-network"
+    }
   }
 ]
