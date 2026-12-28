@@ -6,7 +6,9 @@
     "name": "BNB",
     "symbol": "BNB",
     "logoURI": "https://raw.githubusercontent.com/sonarwatch/token-lists/main/images/common/BNB.png",
-    "tags": ["native"],
+    "tags": [
+      "native"
+    ],
     "extensions": {
       "coingeckoId": "binancecoin"
     }
@@ -18,9 +20,19 @@
     "symbol": "WBNB",
     "decimals": 18,
     "logoURI": "https://raw.githubusercontent.com/sonarwatch/token-lists/main/images/common/BNB.png",
-    "tags": ["wnative"],
+    "tags": [
+      "wnative"
+    ],
     "extensions": {
       "coingeckoId": "wbnb"
     }
+  },
+  {
+    "chainId": 56,
+    "address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+    "name": "Vestria",
+    "symbol": "VRIA",
+    "decimals": 18,
+    "logoURI": "https://raw.githubusercontent.com/Octav-Labs/sw-token-lists/main/images/bnb/0x2AbE412185365e04BA3998C894Fc616Ee58E8b89.png"
   }
 ]
